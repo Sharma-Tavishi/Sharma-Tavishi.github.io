@@ -1,0 +1,140 @@
+{
+  "name": "Tavishi Sharma",
+  "headline": "MS student in AI Engineering at Carnegie Mellon University",
+  "location": "Pittsburgh, PA",
+  "summary": "I build and study trustworthy, agentic AI systems: runtime safety checks for autonomous agents, machine learning that explains its predictions, and tools that catch accessibility regressions before release.",
+  "about": [
+    "I'm a Master's student in Artificial Intelligence Engineering in Carnegie Mellon's ECE department, graduating in December 2027. Before CMU, I earned a BS in Computer Science with a minor in Mathematics from Arizona State University, where I made the Dean's List every semester and wrote my Barrett Honors thesis on flight delay prediction.",
+    "My work sits between research and engineering. TrustBench, my framework for verifying AI agent actions before they run, was published at AAAI 2026. I also taught engineering courses at ASU as a teaching assistant for over three years and interned as a software engineer at SelfBest."
+  ],
+  "contact": {
+    "email": "tavishisharma0505@gmail.com",
+    "github": "Sharma-Tavishi",
+    "linkedin": "tavishi-sharma05",
+    "website": "https://sharma-tavishi.github.io/"
+  },
+  "resume_pdf": "Tavishi_Sharma_Resume.pdf",
+  "headshot": "Tavishi_Headshot.jpeg",
+
+  "education": [
+    {
+      "school": "Carnegie Mellon University",
+      "degree": "Master of Science, Artificial Intelligence Engineering (ECE)",
+      "location": "Pittsburgh, PA",
+      "start": "Aug 2026",
+      "end": "Dec 2027",
+      "notes": ["Coursework: Machine Learning, Systems and Toolchain for AI, Human-AI Interaction"]
+    },
+    {
+      "school": "Arizona State University",
+      "degree": "Bachelor of Science, Computer Science · Minor in Mathematics",
+      "location": "Tempe, AZ",
+      "start": "Aug 2022",
+      "end": "May 2026",
+      "notes": ["GPA 3.9/4.0 · Dean's List, Fall 2022 – Spring 2026"]
+    }
+  ],
+
+  "research": [
+    {
+      "title": "TrustBench: Runtime Agent Safety Verification Framework",
+      "context": "Independent Research",
+      "start": "Jun 2025",
+      "end": "Oct 2025",
+      "badge": "AAAI 2026",
+      "bullets": [
+        "Developed TrustBench, a dual-mode framework for real-time trust verification in agentic AI systems. It combines a multi-dimensional benchmark suite with a toolkit that agents call to verify action safety before execution.",
+        "Built domain-specific verification plugins for healthcare and finance, reducing harmful agentic actions by 87%, an improvement of more than 35% over baselines."
+      ],
+      "tags": ["Agentic AI", "LLMs", "Python"],
+      "links": [{ "label": "Paper", "url": "https://arxiv.org/abs/2603.09157" }]
+    },
+    {
+      "title": "Flight Delay Prediction",
+      "context": "ASU Barrett Honors Thesis",
+      "start": "Aug 2025",
+      "end": "May 2026",
+      "bullets": [
+        "Built an end-to-end machine learning system that classifies flight delay severity across 987K US domestic flights using a multi-task LightGBM model. SHAP analysis identified route historical delay and departure hour as the strongest predictors.",
+        "Developed a dual-path natural language interface powered by the Claude and AeroDataBox APIs, with live Open-Meteo weather data, enabling flexible natural-language input for real-time delay prediction."
+      ],
+      "tags": ["LightGBM", "SHAP", "Claude API", "AeroDataBox", "Open-Meteo"]
+    },
+    {
+      "title": "Project ENTERPRISE",
+      "context": "Research Fellow, ASU – NASA JPL",
+      "start": "Aug 2024",
+      "end": "May 2025",
+      "bullets": [
+        "Synthesized findings from academic and NASA policy sources to evaluate governance mechanisms for space technology ownership, identifying regulatory gaps and risks of monopolization in current frameworks.",
+        "Co-organized a university-wide workshop with NASA JPL to present research on equitable access to space innovation, translating findings on ownership and access barriers for a broader academic audience."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "ReleaseLens: AI-Assisted Accessibility Regression Testing",
+      "start": "Aug 2026",
+      "end": "Dec 2026",
+      "bullets": [
+        "Built a Playwright-based tool that replays tasks on baseline and candidate builds in Chromium under keyboard-only, 400% zoom, and 320px reflow conditions. It compares runs step by step and explains each regression with the screenshot evidence behind it.",
+        "Implemented custom target support so teams can test their own apps from a JSON task flow. Requests are limited to allow-listed hosts, blocked cross-origin requests are listed in the report, and test credentials stay out of version control."
+      ],
+      "tags": ["Playwright", "Chromium", "Accessibility"]
+    },
+    {
+      "title": "Multi-Domain Inference-Time Reasoning Agent",
+      "start": "Jan 2026",
+      "end": "Apr 2026",
+      "bullets": [
+        "Implemented an inference-time reasoning agent across five domains using eight techniques, including Chain-of-Thought, Self-Consistency, ReAct, Tree of Thought, and LLM-as-Judge.",
+        "Built robust infrastructure with HTTP retries, sandboxed Python code execution, incremental checkpointing, and LLM call budget tracking; deployed on ASU's SOL cluster using a Qwen3 model via an OpenAI-compatible API."
+      ],
+      "tags": ["ReAct", "Tree of Thought", "Qwen3"]
+    },
+    {
+      "title": "RBS Manager: Leasing Management Platform",
+      "context": "Capstone Project",
+      "start": "Aug 2025",
+      "end": "Mar 2026",
+      "bullets": [
+        "Led a 4-person team to build and deploy a production leasing platform for a commercial property firm.",
+        "Engineered a 4-step letter generation pipeline that resolves step-up rates and operating cost adjustments across 30+ template variables. It renders bulk PDF exports through headless Chrome and converts uploaded DOCX files into templates with Pandoc."
+      ],
+      "tags": ["Headless Chrome", "Pandoc"]
+    }
+  ],
+
+  "experience": [
+    {
+      "role": "Undergraduate Teaching Assistant",
+      "org": "Arizona State University",
+      "location": "Tempe, AZ",
+      "start": "Jan 2023",
+      "end": "May 2026",
+      "bullets": [
+        "Supported instruction and labs for Digital Design Fundamentals and Principles of Programming with over 60 students per semester, mentoring them on project design, debugging, and engineering practices.",
+        "Received the Fulton Extended Service Award for long-term impact."
+      ]
+    },
+    {
+      "role": "Software Engineering Intern",
+      "org": "SelfBest",
+      "location": "Pittsburgh, PA",
+      "start": "Jun 2025",
+      "end": "Aug 2025",
+      "bullets": [
+        "Researched and designed brain-training and relaxation game concepts aimed at reducing workplace stress for engineering teams, contributing to product direction for the platform's wellness features.",
+        "Conducted competitive analysis of emerging productivity software to identify opportunities for platform improvements. Managed software operations and user workflows for a productivity platform designed for engineers."
+      ]
+    }
+  ],
+
+  "skills": [
+    { "label": "Languages", "items": ["Python", "Java", "C", "C++", "MySQL", "Scheme", "Prolog"] },
+    { "label": "AI / ML", "items": ["CUDA", "PyTorch", "TensorFlow", "scikit-learn", "Pandas", "NumPy", "Kafka", "SparkML", "LLMs"] },
+    { "label": "Software", "items": ["AWS", "Docker", "MATLAB", "Git", "PostgreSQL", "GEM5", "Next.js", "React"] },
+    { "label": "Hardware", "items": ["Arduino", "NVIDIA GPUs", "Raspberry Pi"] }
+  ]
+}
