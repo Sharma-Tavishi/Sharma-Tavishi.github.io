@@ -3,6 +3,7 @@
 (function () {
   var PAGES = [
     ['index.html', 'About'],
+    ['research.html', 'Research'],
     ['projects.html', 'Projects'],
     ['experience.html', 'Experience'],
     ['skills.html', 'Skills'],
@@ -57,4 +58,22 @@
       <div class="wrap pagenav-links">${links}</div>
     </nav>
   </div>`);
+
+  // On narrow phones the links scroll sideways: show the current page and fade the edge that has more.
+  var nav = document.querySelector('.pagenav-links');
+  var current = nav.querySelector('[aria-current="page"]');
+  var edges = function () {
+    nav.classList.toggle('more-left', nav.scrollLeft > 2);
+    nav.classList.toggle('more-right', nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 2);
+  };
+  var settle = function () {
+    if (current && nav.scrollWidth > nav.clientWidth) {
+      nav.scrollLeft = current.offsetLeft - (nav.clientWidth - current.offsetWidth) / 2;
+    }
+    edges();
+  };
+  settle();
+  window.addEventListener('load', settle);
+  window.addEventListener('resize', edges);
+  nav.addEventListener('scroll', edges, { passive: true });
 })();

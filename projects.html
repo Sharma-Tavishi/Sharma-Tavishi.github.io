@@ -4,68 +4,23 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Projects — Tavishi Sharma</title>
-  <meta name="description" content="Selected research and engineering projects by Tavishi Sharma: TrustBench, flight delay prediction, and a multi-domain reasoning agent." />
+  <meta name="description" content="Engineering projects by Tavishi Sharma: a multi-domain reasoning agent, a bookstore management system, finite state machine design, and an assistive vehicle." />
   <meta name="theme-color" content="#4f46e5" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;450;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <!-- Pinned photo, short about and navigation: edit them in header.js -->
-  <script src="header.js"></script>
+  <script src="header.js?v=2"></script>
 
   <main class="wrap page">
     <h1 class="section-title">Projects</h1>
-    <p class="section-lead">Selected research and engineering projects. Source code is linked where available.</p>
+    <p class="section-lead">Selected engineering projects. Source code is linked where available.</p>
 
-    <div class="proj-grid">
-      <!-- TrustBench -->
-      <article class="proj">
-        <div class="top">
-          <h3>TrustBench</h3>
-          <span class="yr">2025</span>
-        </div>
-        <span class="badge">AAAI 2026 Workshop</span>
-        <p>A runtime trust-verification framework for agentic AI — both a benchmark for agent trustworthiness
-          and a toolkit agents invoke to verify actions <em>before</em> executing them. Healthcare and finance
-          modules cut unsafe or harmful actions by <strong>87%</strong>.</p>
-        <div class="stack"><span>Agentic AI</span><span>LLMs</span><span>Python</span></div>
-        <div class="actions">
-          <!-- TODO: replace href with the TrustBench GitHub repo URL -->
-          <a href="https://github.com/Sharma-Tavishi" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.34 9.34 0 015 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
-            Code
-          </a>
-          <!-- TODO: replace href with the AAAI workshop paper URL (or delete this link) -->
-          <a href="#" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3v5h5M8 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V8l-5-5H8z"/></svg>
-            Paper
-          </a>
-        </div>
-      </article>
-
-      <!-- Flight Delay -->
-      <article class="proj">
-        <div class="top">
-          <h3>Flight Delay Prediction</h3>
-          <span class="yr">2025–26</span>
-        </div>
-        <span class="badge">Barrett Honors Thesis</span>
-        <p>An end-to-end ML system predicting US flight-delay severity with LightGBM, trained on
-          <strong>987K flights</strong>. A dual-path NL interface (Claude API + AeroDataBox) with SHAP
-          explanations makes predictions legible to non-technical users.</p>
-        <div class="stack"><span>LightGBM</span><span>SHAP</span><span>Claude API</span></div>
-        <div class="actions">
-          <!-- TODO: replace href with the Flight Delay GitHub repo URL -->
-          <a href="https://github.com/Sharma-Tavishi" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.34 9.34 0 015 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
-            Code
-          </a>
-        </div>
-      </article>
-
+    <div class="proj-grid cols-2">
       <!-- Reasoning Agent -->
       <article class="proj">
         <div class="top">
@@ -85,39 +40,43 @@
           </a>
         </div>
       </article>
-    </div>
 
-    <details class="more">
-      <summary><span class="chev">›</span> Earlier projects &amp; research</summary>
-      <div class="other-grid">
-        <div class="other">
-          <strong>Project ENTERPRISE — NASA JPL</strong><span class="yr">2024–25</span>
-          <p>Undergraduate research on human–robot collaboration for space exploration; studied how sensor/model
-            inconsistencies affect human trust and designed for predictability.</p>
+      <!-- Bookstore -->
+      <article class="proj">
+        <div class="top">
+          <h3>Bookstore Management System</h3>
+          <span class="yr">2024</span>
         </div>
-        <div class="other">
-          <strong>Bookstore Management System</strong><span class="yr">2024</span>
-          <p>SQL/Python system for inventory, customer profiles, and sales monitoring with optimized search and
-            automated low-stock alerts.</p>
+        <p>SQL/Python system for inventory, customer profiles, and sales monitoring with optimized search and
+          automated low-stock alerts.</p>
+      </article>
+
+      <!-- FSM -->
+      <article class="proj">
+        <div class="top">
+          <h3>Finite State Machine Design</h3>
+          <span class="yr">2023</span>
         </div>
-        <div class="other">
-          <strong>Finite State Machine Design</strong><span class="yr">2023</span>
-          <p>Two FSM architectures with asynchronous set/reset flip-flops, logic optimized via Karnaugh maps and
-            validated through stakeholder interviews.</p>
+        <p>Two FSM architectures with asynchronous set/reset flip-flops, logic optimized via Karnaugh maps and
+          validated through stakeholder interviews.</p>
+      </article>
+
+      <!-- Project Spyn -->
+      <article class="proj">
+        <div class="top">
+          <h3>Project Spyn — Assistive Vehicle</h3>
+          <span class="yr">2022</span>
         </div>
-        <div class="other">
-          <strong>Project Spyn — Assistive Vehicle</strong><span class="yr">2022</span>
-          <p>Two-wheeled mobility-assist prototype (Lego EV3 + MATLAB) with ultrasonic sensing, color-triggered
-            navigation, and automated payload pickup.</p>
-        </div>
-      </div>
-    </details>
+        <p>Two-wheeled mobility-assist prototype (Lego EV3 + MATLAB) with ultrasonic sensing, color-triggered
+          navigation, and automated payload pickup.</p>
+      </article>
+    </div>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">© <span id="y"></span> Tavishi Sharma · Built with HTML &amp; CSS · Tempe, AZ</div>
   </footer>
 
-  <script src="main.js"></script>
+  <script src="main.js?v=2"></script>
 </body>
 </html>
