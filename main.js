@@ -1,33 +1,35 @@
-// Theme toggle (the initial theme is set by an inline script in <head>)
-const root = document.documentElement;
-const themeBtn = document.getElementById('themeBtn');
-const syncThemeBtn = () => themeBtn.setAttribute('aria-pressed', root.classList.contains('dark'));
-syncThemeBtn();
-themeBtn.addEventListener('click', () => {
-  const dark = root.classList.toggle('dark');
-  syncThemeBtn();
-  try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
-});
+// Loaded in <head> so the saved theme applies before the page paints (no white flash).
+(function () {
+  var root = document.documentElement;
+  var dark;
+  try { var saved = localStorage.getItem('theme'); if (saved) dark = saved === 'dark'; } catch (e) {}
+  if (dark === undefined) dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  root.classList.toggle('dark', dark);
 
-// Mobile nav
-const navToggle = document.getElementById('navToggle');
-const navLinks = document.getElementById('navLinks');
-const setNav = (open) => {
-  navLinks.classList.toggle('open', open);
-  navToggle.setAttribute('aria-expanded', open);
-};
-navToggle.addEventListener('click', () => setNav(!navLinks.classList.contains('open')));
-navLinks.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setNav(false)));
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setNav(false); });
+  document.addEventListener('DOMContentLoaded', function () {
+    var btn = document.getElementById('themeBtn');
+    if (btn) {
+      var sync = function () { btn.setAttribute('aria-pressed', root.classList.contains('dark')); };
+      sync();
+      btn.addEventListener('click', function () {
+        var isDark = root.classList.toggle('dark');
+        sync();
+        try { localStorage.setItem('theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+    }
 
-// Highlight the nav link for the section in view
-const links = Array.from(document.querySelectorAll('.navlink'));
-const sections = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-const spy = () => {
-  const y = window.scrollY + 140;
-  let idx = -1;
-  sections.forEach((s, i) => { if (s.offsetTop <= y) idx = i; });
-  links.forEach((a, i) => a.classList.toggle('active', i === idx));
-};
-document.addEventListener('scroll', spy, { passive: true });
-spy();
+    // On narrow screens the tab row scrolls sideways: bring the current tab into view.
+    var list = document.getElementById('tabList');
+    var current = list && list.querySelector('[aria-current="page"]');
+    if (current) list.scrollLeft = current.offsetLeft - (list.clientWidth - current.offsetWidth) / 2;
+    if (list) {
+      var fade = function () {
+        list.classList.toggle('more-left', list.scrollLeft > 2);
+        list.classList.toggle('more-right', list.scrollLeft + list.clientWidth < list.scrollWidth - 2);
+      };
+      fade();
+      list.addEventListener('scroll', fade, { passive: true });
+      window.addEventListener('resize', fade);
+    }
+  });
+})();
